@@ -48,7 +48,7 @@ public class EnrollmentService {
             throw new ResponseStatusException(org.springframework.http.HttpStatus.CONFLICT,
                     "Sei già iscritto a questo evento.");
         }
-        // Il blocco serializza le iscrizioni e READ_COMMITTED vede quelle già confermate.
+        // Con il blocco, le richieste controllano i posti una alla volta.
         if (enrollmentRepository.countByEventIdAndStatus(event.getId(), EnrollmentStatus.ACTIVE) >= event.getCapacity()) {
             throw new ResponseStatusException(org.springframework.http.HttpStatus.CONFLICT,
                     "Non ci sono più posti disponibili.");
