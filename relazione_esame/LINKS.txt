@@ -1,0 +1,4 @@
+Repository backend: https://github.com/saverio252/Campus-Board-Backend
+Repository frontend: https://github.com/saverio252/Campus-Board-Frontend
+Bacheca Trello: https://trello.com/b/L305Jngq/campusquest
+Bacheca Miro: https://miro.com/app/board/uXjVEDV0RKs=/
