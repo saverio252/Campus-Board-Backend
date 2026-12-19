@@ -1,4 +1,4 @@
-# CampusQuest Backend
+# Campus Board Backend
 
 API Spring Boot per catalogo, accesso e iscrizioni. Servono Java 17, Maven e MySQL.
 

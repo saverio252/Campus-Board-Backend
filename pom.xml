@@ -14,8 +14,8 @@
     <groupId>it.unife</groupId>
     <artifactId>campusquest-backend</artifactId>
     <version>1.0.0</version>
-    <name>campusquest-backend</name>
-    <description>Backend Spring Boot del progetto CampusQuest</description>
+    <name>Campus Board Backend</name>
+    <description>Backend Spring Boot del progetto Campus Board</description>
 
     <properties>
         <java.version>17</java.version>
